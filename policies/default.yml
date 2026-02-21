@@ -1,0 +1,30 @@
+env: dev
+
+rules:
+  block_statements: [DROP, TRUNCATE]
+  require_where_for_writes: true
+  require_limit_for_select: true
+  default_limit: 500
+
+  banned_tables: ["credit_cards", "ssn_table"]
+  banned_columns: ["password", "ssn"]
+
+  explain_budgets:
+    enabled: true
+    max_total_cost: 200000
+    max_rows: 2000000
+
+  postgres_dsn: "postgresql://postgres:postgres@localhost:5432/postgres"
+
+env_overrides:
+  prod:
+    block_writes: true
+  staging:
+    block_writes: false
+  dev:
+    block_writes: false
+
+audit:
+  enabled: true
+  file: audit.jsonl
+  tamper_evident: true
