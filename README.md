@@ -115,20 +115,9 @@ This provides accountability and traceability for all query decisions.
 
 ---
 
-## Why This Project Matters
-
-GuardRail SQL demonstrates:
-
-* Systems thinking
-* Production risk awareness
-* Data governance best practices
-* Real‑world backend tooling design
-
-This is **not** a CRUD app — it’s internal infrastructure.
-
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 * **Python 3.9**
 * **sqlglot** – SQL AST parsing
@@ -139,7 +128,7 @@ This is **not** a CRUD app — it’s internal infrastructure.
 
 ---
 
-## ▶️ Demo (2 minutes)
+## Demo (2 minutes)
 
 ```bash
 # Safe SELECT
